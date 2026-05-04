@@ -1,0 +1,433 @@
+{
+  "prefix": "/",
+  "xp": {
+    "enabled": true,
+    "min": 5,
+    "max": 15,
+    "cooldown": 5000
+  },
+  "welcome": {
+    "enabled": false,
+    "channel": "1470839858988712095"
+  },
+  "settings": {},
+  "templates": {},
+  "xpData": {},
+  "roles": {
+    "ticketMentionRole": "1470839858154049608"
+  },
+  "channels": {
+    "adhkar": "1471301665134088233",
+    "levels": "1470839858988712096",
+    "tickets": "1470839858988712093",
+    "shh_news": "1470855508729663741",
+    "shh_memes": "1470839859957465254",
+    "shh_manhwa": "1473432020095996220",
+    "shh_episodes": "1473468283318567015",
+    "bump": "1473044417555202273",
+    "booster": "1471626346370433222"
+  },
+  "lang": "en",
+  "joinTimestamps": {
+    "1434810151306793080": 1771885847581,
+    "1051892412152295426": 1773280206568,
+    "1481382026224337030": 1773309038673,
+    "1334924461971083284": 1774620002631,
+    "1487196299500458004": 1774646424924,
+    "790686835666976809": 1774717295033,
+    "1487366634665414688": 1774717504060,
+    "770723086286323734": 1774726015181,
+    "554680509049995276": 1774783885572,
+    "1444248709247402017": 1774972985493,
+    "1404573683967594636": 1775166524026,
+    "959084782975860821": 1775507786188
+  },
+  "levelRoles": {
+    "5": [
+      "1472266359307243670"
+    ],
+    "10": [
+      "1470839857893998678"
+    ],
+    "20": [
+      "1470839857965436936"
+    ],
+    "50": [
+      "1472270474926096436"
+    ],
+    "100": [
+      "1470839858128879801"
+    ]
+  },
+  "afkUsers": {
+    "1057696883679690832": {
+      "reason": "بعيد عن الشاشة",
+      "originalNick": "𝕾𝖆𝖒𝖎",
+      "timestamp": 1774630784074
+    }
+  },
+  "levels": {
+    "messageTemplate": "<a:Pik:1471284527086436483> {mentione}<a:8wii:1475621116767899740>  \nلقد اخترقت الظلام بصعودك للمستوى {level} ⚡\nقاعدة Panthom Base تفخر بصعودك للنخبة! <a:emojidiscord:1471285175928492247>"
+  },
+  "users": {
+    "1057696883679690832": {
+      "balance": 999795298,
+      "xp": 1382,
+      "level": 7,
+      "stats": {
+        "messages_count": 222,
+        "daily_count": 4,
+        "work_count": 2,
+        "rob_count": 1,
+        "guess_count": 2,
+        "fish_count": 1,
+        "roulette_count": 1
+      },
+      "race": "elf",
+      "class": "assassin",
+      "stage": 1,
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "potions": [],
+        "skills": [
+          "holy_smite",
+          "shadow_step",
+          "lava_burst",
+          "ice_spike",
+          "divine_heal",
+          "shield_wall",
+          "fireball"
+        ],
+        "fishes": [
+          {
+            "name": "أخطبوط ذكي",
+            "value": 200,
+            "at": 1773348248105
+          }
+        ]
+      },
+      "equipment": {
+        "weapons": {
+          "id": "celestial_spear",
+          "name": "رمح سماوي",
+          "price": 40000,
+          "atk": 520,
+          "emoji": "🌟"
+        }
+      },
+      "last_daily": 1774619997088,
+      "farm": {
+        "inventory": {
+          "carrots": 0
+        },
+        "last_plant": 0,
+        "planted": []
+      },
+      "upgrades": {
+        "hp": 12,
+        "atk": 12
+      },
+      "last_work": 1774619988847,
+      "last_rob": 1773347461921,
+      "last_fish": 1773348248105,
+      "last_salary": 1773349016516,
+      "prestige": 1
+    },
+    "1268308144409415701": {
+      "balance": 1262,
+      "xp": 203,
+      "level": 2,
+      "stats": {
+        "messages_count": 13,
+        "work_count": 1,
+        "daily_count": 1
+      },
+      "last_work": 1772243869509,
+      "last_daily": 1772243879813,
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "potions": [],
+        "skills": []
+      },
+      "equipment": {},
+      "race": "human",
+      "class": "warrior",
+      "stage": 1,
+      "farm": {
+        "inventory": {
+          "grapes": 0
+        },
+        "last_plant": 0
+      }
+    },
+    "1334177226635214932": {
+      "balance": 1000,
+      "xp": 22,
+      "level": 1,
+      "stats": {
+        "messages_count": 2
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "potions": [],
+        "skills": []
+      },
+      "equipment": {}
+    },
+    "1051892412152295426": {
+      "balance": 1259,
+      "xp": 759,
+      "level": 5,
+      "stats": {
+        "messages_count": 51,
+        "work_count": 1
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "potions": [],
+        "skills": []
+      },
+      "equipment": {},
+      "race": "demon",
+      "class": "warrior",
+      "stage": 1,
+      "last_work": 1772241235708,
+      "farm": {
+        "inventory": {
+          "carrots": 0
+        },
+        "last_plant": 0
+      }
+    },
+    "1262085988633542752": {
+      "balance": 3224,
+      "xp": 792,
+      "level": 5,
+      "stats": {
+        "messages_count": 19,
+        "daily_count": 2,
+        "rob_count": 1,
+        "fish_count": 1
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "potions": [],
+        "skills": [],
+        "fishes": [
+          {
+            "name": "سمكة صغيرة",
+            "value": 30,
+            "at": 1773349878977
+          }
+        ]
+      },
+      "equipment": {},
+      "last_salary": 1773349326846,
+      "last_rob": 1773349345094,
+      "last_daily": 1773349529275,
+      "last_fish": 1773349878977
+    },
+    "1290915770897006596": {
+      "balance": 1400,
+      "xp": 428,
+      "level": 2,
+      "stats": {
+        "messages_count": 16,
+        "guess_count": 1
+      },
+      "inventory": {
+        "weapons": [],
+        "armor": [],
+        "potions": [],
+        "skills": []
+      },
+      "equipment": {}
+    },
+    "1487027811053994045": {
+      "xp": 138,
+      "level": 2,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 13
+      }
+    },
+    "1469348660830540000": {
+      "xp": 28,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 3
+      }
+    },
+    "1417972552072036353": {
+      "xp": 23,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 2
+      }
+    },
+    "1434075981521359033": {
+      "xp": 154,
+      "level": 2,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 16
+      }
+    },
+    "1257002429317124108": {
+      "xp": 29,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 3
+      }
+    },
+    "920011344332324904": {
+      "xp": 33,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 3
+      }
+    },
+    "1487490439345995790": {
+      "xp": 90,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 8
+      },
+      "farm": {
+        "inventory": {},
+        "planted": []
+      }
+    },
+    "1471663051534241813": {
+      "xp": 85,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 9
+      }
+    },
+    "369799285547466752": {
+      "xp": 9,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 1
+      }
+    },
+    "1444248709247402017": {
+      "xp": 14,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 1
+      }
+    },
+    "1363838088501264515": {
+      "xp": 10,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 1
+      }
+    },
+    "1298313426069618758": {
+      "xp": 26,
+      "level": 1,
+      "balance": 1000,
+      "stats": {
+        "messages_count": 2
+      }
+    },
+    "790069644001148928": {
+      "balance": 10000,
+      "xp": 5000,
+      "boost_claims": [
+        "2026-04"
+      ]
+    }
+  },
+  "rules": {
+    "enabled": false,
+    "role": null,
+    "channel": "1470839858988712094",
+    "message": null,
+    "lastMessageId": "1477116039656636639"
+  },
+  "shh_follows": [
+    {
+      "id": "zmbbjn",
+      "type": "telegram",
+      "handle": "businessma7room",
+      "category": "news",
+      "channelId": "1480014615462281297",
+      "lastPost": "businessma7room/38833"
+    },
+    {
+      "id": "pzl6xm",
+      "type": "telegram",
+      "handle": "Animeatk",
+      "category": "news",
+      "channelId": "1470855508729663741",
+      "lastPost": "Animeatk/40921"
+    },
+    {
+      "id": "kq2u0b",
+      "type": "twitter",
+      "handle": "NewsNow4USA",
+      "category": "news",
+      "channelId": "1480014615462281297",
+      "lastPost": "2037523799357198356"
+    },
+    {
+      "id": "cz99ma",
+      "type": "twitter",
+      "handle": "HarlanCoben",
+      "category": "news",
+      "channelId": "1480017427604443156",
+      "lastPost": "2033919441709187450"
+    },
+    {
+      "id": "qlkukr",
+      "type": "twitter",
+      "handle": "3asqmanga",
+      "category": "news",
+      "channelId": "1473432020095996220",
+      "lastPost": "2037479516960940256"
+    },
+    {
+      "id": "i6l2u",
+      "type": "twitter",
+      "handle": "ASCom0",
+      "category": "news",
+      "channelId": "1470855508729663741",
+      "lastPost": "2037544296266510418"
+    }
+  ],
+  "shh_global_lasts": {
+    "animeatk_ep": "animeatk_ep/2704",
+    "nn7on": "nn7on/816",
+    "AnimeTherapy": "2037538492289306895",
+    "iconarabmemes": "2037318921670275161"
+  },
+  "autoRole": {
+    "enabled": true,
+    "roleId": "1471250678117564550"
+  },
+  "timedRoles": [
+    {
+      "id": "1472266084005711882",
+      "days": 7
+    }
+  ],
+  "last_bump_time": 1775575368169
+}

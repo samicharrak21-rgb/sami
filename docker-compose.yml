@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  sami-bot:
+    build: .
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - .env
